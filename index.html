@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador de Entradas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>El trabajo práctico estará basado en un simulador de entradas para un concierto, contemplando dos tipos: entrada general y entrada VIP. </h1>
+  </header>
+
+  <main>
+    <section id="form-section">
+      <h2>Compra tus entradas</h2>
+      <form id="formCompra">
+        <label>Nombre:</label>
+        <input type="text" id="nombre" required>
+
+        <label>Tipo de entrada:</label>
+        <select id="tipoEntrada">
+          <option value="500">General - $500</option>
+          <option value="1200">VIP - $1200</option>
+        </select>
+
+        <label>Cantidad:</label>
+        <input type="number" id="cantidad" min="1" required>
+
+        <button type="submit">Calcular total</button>
+      </form>
+    </section>
+
+    <section id="resultado"></section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
